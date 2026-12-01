@@ -1,0 +1,6 @@
+{
+  "name": "CoffeeShop by Kamran",
+  "description": "Artisan specialty coffee roastery and full-stack microservices e-commerce platform with live catalog, inventory, cart, checkout, order tracking, and service gateway.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
